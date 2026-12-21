@@ -47,8 +47,8 @@ modules:
           name: feedparser
           packagetype: bdist_wheel
       - type: file
-        url: https://files.pythonhosted.org/packages/85/a0/79a31f898092e145bd66e2b338fb0656979acb2bbbcae8220940fbfcd820/feedparser_sgmllib-2.1.0-py3-none-any.whl
-        sha256: 2cab2d43b95a954f920f18aebce7a4dbbb3f539780b127e2aa114f579821e01d
+        url: https://files.pythonhosted.org/packages/47/97/c6acb712f0e194ca16f249a7a6b8760c39098e49a96104b135721694386c/feedparser_sgmllib-2.2.0-py3-none-any.whl
+        sha256: 291234ce8ef9c212f25736a006b38c2cda22efa06ac1b1965290c96cde32b19e
         x-checker-data:
           type: pypi
           name: feedparser_sgmllib
