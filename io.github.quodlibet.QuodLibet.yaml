@@ -212,8 +212,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/quodlibet/quodlibet.git
-        tag: release-4.7.1
-        commit: f98c33c9fcaf222f3f259ccdd8e79adc833734a0
+        tag: release-4.8.0
+        commit: bf689f918e995d568c3faef8a34aa1c2ba0823e4
         x-checker-data:
           type: git
           tag-pattern: ^release-([\d.]+)$
