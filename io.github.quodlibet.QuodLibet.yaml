@@ -212,7 +212,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/quodlibet/quodlibet.git
-        branch: quodlibet-4.8
         commit: 909ca70fa3e9dc48bafab94ed2d8114f8fb3d960
         x-checker-data:
           type: git
